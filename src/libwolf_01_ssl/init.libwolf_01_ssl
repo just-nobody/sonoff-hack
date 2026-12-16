@@ -22,7 +22,8 @@ cd "${BUILD_FOLDER}"
 ./configure CC=arm-sonoff-linux-uclibcgnueabi-gcc \
     CFLAGS="-Os -I${CROSSLINK_BASE}/arm-sonoff-linux-uclibcgnueabi/sysroot/usr/include -L${CROSSLINK_BASE}/arm-sonoff-linux-uclibcgnueabi/sysroot/lib" \
     AR=arm-sonoff-linux-uclibcgnueabi-ar \
-    RANLIB=arm-sonoff-linux-uclibcgnueabi-ranlib \
+    --disable-examples \
+    --disable-crypttests \
     --host=arm-sonoff-linux-uclibcgnueabi \
     --prefix=$CPWD/_install \
     || exit 1
